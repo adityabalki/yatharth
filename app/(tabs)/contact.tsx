@@ -135,7 +135,7 @@ export default function ContactScreen() {
 
 
 
-        <TouchableOpacity 
+        <TouchableOpacity
           style={styles.infoCard}
           onPress={() => openLink("https://yatharthwelfarefoundationnagpur.in")}
         >
@@ -145,23 +145,7 @@ export default function ContactScreen() {
           <View style={styles.infoContent}>
             <Text style={styles.infoTitle}>Website</Text>
             <Text style={styles.infoText}>www.yatharthwelfarefoundationnagpur.in</Text>
-          </View>
-        </TouchableOpacity>
-      </View>
-
-      {/* Developer Info */}
-      <View style={styles.infoSection}>
-        <Text style={styles.sectionTitle}>Website Developer</Text>
-        <TouchableOpacity
-          style={styles.infoCard}
-          onPress={() => Linking.openURL("mailto:aditya.balki@gmail.com")}
-        >
-          <View style={styles.iconContainer}>
-            <Mail size={24} color="#E67E22" />
-          </View>
-          <View style={styles.infoContent}>
-            <Text style={styles.infoTitle}>Developer</Text>
-            <Text style={styles.infoText}>aditya.balki@gmail.com</Text>
+            <Text style={styles.infoSubtext}>Developed by aditya.balki@gmail.com</Text>
           </View>
         </TouchableOpacity>
       </View>
